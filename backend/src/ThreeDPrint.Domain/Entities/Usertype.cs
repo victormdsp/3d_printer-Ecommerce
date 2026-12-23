@@ -3,7 +3,7 @@ using System.Collections.Generic;
 
 namespace ThreeDPrint.Domain.Entities;
 
-public partial class Usertype
+public partial class UserType
 {
     public int UtypeId { get; set; }
 

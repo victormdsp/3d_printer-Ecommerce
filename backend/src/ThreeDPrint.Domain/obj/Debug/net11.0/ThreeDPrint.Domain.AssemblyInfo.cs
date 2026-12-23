@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ThreeDPrint.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+36c0101cfe0f7e26f0b61291b63cf442a9953843")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f2e5226e049f959d0cd14863c49d1fa2d263d5da")]
 [assembly: System.Reflection.AssemblyProductAttribute("ThreeDPrint.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ThreeDPrint.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

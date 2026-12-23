@@ -13,5 +13,5 @@ public partial class Printer
 
     public int PtypeId { get; set; }
 
-    public virtual Printertype Ptype { get; set; } = null!;
+    public virtual PrinterType Ptype { get; set; } = null!;
 }

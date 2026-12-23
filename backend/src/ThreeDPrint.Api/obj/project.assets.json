@@ -2,6 +2,35 @@
   "version": 4,
   "targets": {
     "net11.0": {
+      "FluentValidation/12.2.0": {
+        "type": "package",
+        "compile": {
+          "lib/net8.0/FluentValidation.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/FluentValidation.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "FluentValidation.DependencyInjectionExtensions/12.2.0": {
+        "type": "package",
+        "dependencies": {
+          "FluentValidation": "12.2.0"
+        },
+        "compile": {
+          "lib/net8.0/FluentValidation.DependencyInjectionExtensions.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/FluentValidation.DependencyInjectionExtensions.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "Humanizer.Core/3.0.10": {
         "type": "package",
         "compile": {
@@ -680,6 +709,21 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
+      "ThreeDPrint.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v11.0",
+        "dependencies": {
+          "FluentValidation": "12.2.0",
+          "FluentValidation.DependencyInjectionExtensions": "12.2.0",
+          "ThreeDPrint.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/ThreeDPrint.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ThreeDPrint.Application.dll": {}
+        }
+      },
       "ThreeDPrint.Domain/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v11.0",
@@ -696,6 +740,7 @@
         "dependencies": {
           "Microsoft.EntityFrameworkCore": "11.0.0",
           "Npgsql.EntityFrameworkCore.PostgreSQL": "11.0.0",
+          "ThreeDPrint.Application": "1.0.0",
           "ThreeDPrint.Domain": "1.0.0"
         },
         "compile": {
@@ -708,6 +753,36 @@
     }
   },
   "libraries": {
+    "FluentValidation/12.2.0": {
+      "sha512": "DR3lFbdnKucaaj1/8zMNOACMz/64igzox1yVZSFVsLxYB5mxAB+wFP1WZ8fjwrZnbU1KA1DoMzHKYKxUfuZ4wQ==",
+      "type": "package",
+      "path": "fluentvalidation/12.2.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "fluent-validation-icon.png",
+        "fluentvalidation.12.2.0.nupkg.sha512",
+        "fluentvalidation.nuspec",
+        "lib/net8.0/FluentValidation.dll",
+        "lib/net8.0/FluentValidation.xml"
+      ]
+    },
+    "FluentValidation.DependencyInjectionExtensions/12.2.0": {
+      "sha512": "QpKXgiO9E6wXCh19X2Musn8MZM0xt7KQt/QrD6GDBn3MCUfy8a+rkhCzrYJNCfoxTsTRQ7bpKP8T3geTnJNNeQ==",
+      "type": "package",
+      "path": "fluentvalidation.dependencyinjectionextensions/12.2.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "fluent-validation-icon.png",
+        "fluentvalidation.dependencyinjectionextensions.12.2.0.nupkg.sha512",
+        "fluentvalidation.dependencyinjectionextensions.nuspec",
+        "lib/net8.0/FluentValidation.DependencyInjectionExtensions.dll",
+        "lib/net8.0/FluentValidation.DependencyInjectionExtensions.xml"
+      ]
+    },
     "Humanizer.Core/3.0.10": {
       "sha512": "yZIhtw8sYuvsONzQbZxWpR60tMWYHXoo0DL6nyOqSFiU5POjBTSEyWFpTQtJEZuy+oqiYTXKXY/Mjx7KnqIQFw==",
       "type": "package",
@@ -1539,6 +1614,11 @@
         "system.composition.typedparts.nuspec",
         "useSharedDesignerContext.txt"
       ]
+    },
+    "ThreeDPrint.Application/1.0.0": {
+      "type": "project",
+      "path": "../ThreeDPrint.Application/ThreeDPrint.Application.csproj",
+      "msbuildProject": "../ThreeDPrint.Application/ThreeDPrint.Application.csproj"
     },
     "ThreeDPrint.Domain/1.0.0": {
       "type": "project",

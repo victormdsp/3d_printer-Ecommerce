@@ -15,7 +15,7 @@ public partial class Product
 
     public int ProductTotalInStock { get; set; }
 
-    public virtual ICollection<Orderproduct> Orderproducts { get; set; } = new List<Orderproduct>();
+    public virtual ICollection<OrderProduct> OrderProducts { get; set; } = new List<OrderProduct>();
 
-    public virtual ICollection<Productmaterial> Productmaterials { get; set; } = new List<Productmaterial>();
+    public virtual ICollection<ProductMaterial> ProductMaterials { get; set; } = new List<ProductMaterial>();
 }

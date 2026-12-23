@@ -3,7 +3,7 @@ using System.Collections.Generic;
 
 namespace ThreeDPrint.Domain.Entities;
 
-public partial class Orderproduct
+public partial class OrderProduct
 {
     public int OproductId { get; set; }
 

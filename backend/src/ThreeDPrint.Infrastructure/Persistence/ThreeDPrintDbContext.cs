@@ -14,23 +14,23 @@ public partial class ThreeDPrintDbContext : DbContext
 
     public virtual DbSet<Material> Materials { get; set; }
 
-    public virtual DbSet<Materialtype> Materialtypes { get; set; }
+    public virtual DbSet<MaterialType> MaterialTypes { get; set; }
 
     public virtual DbSet<Order> Orders { get; set; }
 
-    public virtual DbSet<Orderproduct> Orderproducts { get; set; }
+    public virtual DbSet<OrderProduct> OrderProducts { get; set; }
 
     public virtual DbSet<Printer> Printers { get; set; }
 
-    public virtual DbSet<Printertype> Printertypes { get; set; }
+    public virtual DbSet<PrinterType> PrinterTypes { get; set; }
 
     public virtual DbSet<Product> Products { get; set; }
 
-    public virtual DbSet<Productmaterial> Productmaterials { get; set; }
+    public virtual DbSet<ProductMaterial> ProductMaterials { get; set; }
 
     public virtual DbSet<User> Users { get; set; }
 
-    public virtual DbSet<Usertype> Usertypes { get; set; }
+    public virtual DbSet<UserType> UserTypes { get; set; }
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
@@ -58,7 +58,7 @@ public partial class ThreeDPrintDbContext : DbContext
                 .HasConstraintName("materials_mtype_id_fkey");
         });
 
-        modelBuilder.Entity<Materialtype>(entity =>
+        modelBuilder.Entity<MaterialType>(entity =>
         {
             entity.HasKey(e => e.MtypeId).HasName("materialtype_pkey");
 
@@ -99,7 +99,7 @@ public partial class ThreeDPrintDbContext : DbContext
                 .HasConstraintName("orders_user_id_fkey");
         });
 
-        modelBuilder.Entity<Orderproduct>(entity =>
+        modelBuilder.Entity<OrderProduct>(entity =>
         {
             entity.HasKey(e => e.OproductId).HasName("orderproducts_pkey");
 
@@ -115,12 +115,12 @@ public partial class ThreeDPrintDbContext : DbContext
             entity.Property(e => e.OrderId).HasColumnName("order_id");
             entity.Property(e => e.ProductId).HasColumnName("product_id");
 
-            entity.HasOne(d => d.Order).WithMany(p => p.Orderproducts)
+            entity.HasOne(d => d.Order).WithMany(p => p.OrderProducts)
                 .HasForeignKey(d => d.OrderId)
                 .OnDelete(DeleteBehavior.Restrict)
                 .HasConstraintName("orderproducts_order_id_fkey");
 
-            entity.HasOne(d => d.Product).WithMany(p => p.Orderproducts)
+            entity.HasOne(d => d.Product).WithMany(p => p.OrderProducts)
                 .HasForeignKey(d => d.ProductId)
                 .OnDelete(DeleteBehavior.Restrict)
                 .HasConstraintName("orderproducts_product_id_fkey");
@@ -150,7 +150,7 @@ public partial class ThreeDPrintDbContext : DbContext
                 .HasConstraintName("printers_ptype_id_fkey");
         });
 
-        modelBuilder.Entity<Printertype>(entity =>
+        modelBuilder.Entity<PrinterType>(entity =>
         {
             entity.HasKey(e => e.PtypeId).HasName("printertype_pkey");
 
@@ -188,7 +188,7 @@ public partial class ThreeDPrintDbContext : DbContext
             entity.Property(e => e.ProductTotalInStock).HasColumnName("product_total_in_stock");
         });
 
-        modelBuilder.Entity<Productmaterial>(entity =>
+        modelBuilder.Entity<ProductMaterial>(entity =>
         {
             entity.HasKey(e => e.PmaterialId).HasName("productmaterials_pkey");
 
@@ -203,12 +203,12 @@ public partial class ThreeDPrintDbContext : DbContext
                 .HasColumnName("pmaterial_quantity");
             entity.Property(e => e.ProductId).HasColumnName("product_id");
 
-            entity.HasOne(d => d.Material).WithMany(p => p.Productmaterials)
+            entity.HasOne(d => d.Material).WithMany(p => p.ProductMaterials)
                 .HasForeignKey(d => d.MaterialId)
                 .OnDelete(DeleteBehavior.Restrict)
                 .HasConstraintName("productmaterials_material_id_fkey");
 
-            entity.HasOne(d => d.Product).WithMany(p => p.Productmaterials)
+            entity.HasOne(d => d.Product).WithMany(p => p.ProductMaterials)
                 .HasForeignKey(d => d.ProductId)
                 .OnDelete(DeleteBehavior.Restrict)
                 .HasConstraintName("productmaterials_product_id_fkey");
@@ -242,7 +242,7 @@ public partial class ThreeDPrintDbContext : DbContext
                 .HasConstraintName("users_utype_id_fkey");
         });
 
-        modelBuilder.Entity<Usertype>(entity =>
+        modelBuilder.Entity<UserType>(entity =>
         {
             entity.HasKey(e => e.UtypeId).HasName("usertypes_pkey");
 

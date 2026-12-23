@@ -15,7 +15,7 @@ public partial class Material
 
     public int MtypeId { get; set; }
 
-    public virtual Materialtype Mtype { get; set; } = null!;
+    public virtual MaterialType Mtype { get; set; } = null!;
 
-    public virtual ICollection<Productmaterial> Productmaterials { get; set; } = new List<Productmaterial>();
+    public virtual ICollection<ProductMaterial> ProductMaterials { get; set; } = new List<ProductMaterial>();
 }

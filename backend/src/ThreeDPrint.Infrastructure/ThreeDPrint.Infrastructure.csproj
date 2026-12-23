@@ -19,4 +19,8 @@
     <ProjectReference Include="..\ThreeDPrint.Domain\ThreeDPrint.Domain.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\ThreeDPrint.Application\ThreeDPrint.Application.csproj" />
+  </ItemGroup>
+
 </Project>

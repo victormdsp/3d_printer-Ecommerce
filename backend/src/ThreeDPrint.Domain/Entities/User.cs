@@ -17,5 +17,5 @@ public partial class User
 
     public virtual ICollection<Order> Orders { get; set; } = new List<Order>();
 
-    public virtual Usertype Utype { get; set; } = null!;
+    public virtual UserType Utype { get; set; } = null!;
 }

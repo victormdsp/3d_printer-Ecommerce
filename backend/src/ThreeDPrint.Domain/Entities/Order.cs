@@ -13,7 +13,7 @@ public partial class Order
 
     public int UserId { get; set; }
 
-    public virtual ICollection<Orderproduct> Orderproducts { get; set; } = new List<Orderproduct>();
+    public virtual ICollection<OrderProduct> OrderProducts { get; set; } = new List<OrderProduct>();
 
     public virtual User User { get; set; } = null!;
 }
