@@ -1,2 +1,9 @@
 <Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ThreeDPrint.Api/ThreeDPrint.Api.csproj" />
+    <Project Path="src/ThreeDPrint.Application/ThreeDPrint.Application.csproj" />
+    <Project Path="src/ThreeDPrint.Domain/ThreeDPrint.Domain.csproj" />
+    <Project Path="src/ThreeDPrint.Infrastructure/ThreeDPrint.Infrastructure.csproj" />
+    <Project Path="src/ThreeDPrint.Worker/ThreeDPrint.Worker.csproj" />
+  </Folder>
 </Solution>
