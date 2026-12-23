@@ -1,0 +1,11 @@
+@ThreeDPrint.Api_HostAddress = http://localhost:5245
+
+GET {{ThreeDPrint.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{ThreeDPrint.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
