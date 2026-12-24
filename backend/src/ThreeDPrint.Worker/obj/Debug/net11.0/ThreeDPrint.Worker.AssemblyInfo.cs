@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ThreeDPrint.Worker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f2e5226e049f959d0cd14863c49d1fa2d263d5da")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b3ce8a73036261a709bfadaef8a05847c1dc38ac")]
 [assembly: System.Reflection.AssemblyProductAttribute("ThreeDPrint.Worker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ThreeDPrint.Worker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

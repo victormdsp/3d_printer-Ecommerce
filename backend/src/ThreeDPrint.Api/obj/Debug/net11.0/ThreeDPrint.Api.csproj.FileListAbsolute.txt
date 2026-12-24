@@ -139,3 +139,7 @@
 /Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Api/bin/Debug/net11.0/Microsoft.NET.StringTools.dll
 /Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Api/bin/Debug/net11.0/ThreeDPrint.Domain.dll
 /Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Api/bin/Debug/net11.0/ThreeDPrint.Domain.pdb
+/Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Api/bin/Debug/net11.0/FluentValidation.dll
+/Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Api/bin/Debug/net11.0/FluentValidation.DependencyInjectionExtensions.dll
+/Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Api/bin/Debug/net11.0/ThreeDPrint.Application.dll
+/Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Api/bin/Debug/net11.0/ThreeDPrint.Application.pdb

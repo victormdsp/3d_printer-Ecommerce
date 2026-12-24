@@ -17,3 +17,5 @@
 /Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Infrastructure/obj/Debug/net11.0/ThreeDPr.F668166A.Up2Date
 /Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Infrastructure/bin/Debug/net11.0/ThreeDPrint.Domain.dll
 /Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Infrastructure/bin/Debug/net11.0/ThreeDPrint.Domain.pdb
+/Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Infrastructure/bin/Debug/net11.0/ThreeDPrint.Application.dll
+/Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Infrastructure/bin/Debug/net11.0/ThreeDPrint.Application.pdb

@@ -16,6 +16,27 @@
           "ThreeDPrint.Api.dll": {}
         }
       },
+      "FluentValidation/12.2.0": {
+        "runtime": {
+          "lib/net8.0/FluentValidation.dll": {
+            "assemblyVersion": "12.0.0.0",
+            "fileVersion": "12.2.0.0",
+            "localPath": "FluentValidation.dll"
+          }
+        }
+      },
+      "FluentValidation.DependencyInjectionExtensions/12.2.0": {
+        "dependencies": {
+          "FluentValidation": "12.2.0"
+        },
+        "runtime": {
+          "lib/net8.0/FluentValidation.DependencyInjectionExtensions.dll": {
+            "assemblyVersion": "12.0.0.0",
+            "fileVersion": "12.2.0.0",
+            "localPath": "FluentValidation.DependencyInjectionExtensions.dll"
+          }
+        }
+      },
       "Humanizer.Core/3.0.10": {
         "runtime": {
           "lib/net10.0/Humanizer.dll": {
@@ -593,6 +614,19 @@
           }
         }
       },
+      "ThreeDPrint.Application/1.0.0": {
+        "dependencies": {
+          "FluentValidation": "12.2.0",
+          "FluentValidation.DependencyInjectionExtensions": "12.2.0",
+          "ThreeDPrint.Domain": "1.0.0"
+        },
+        "runtime": {
+          "ThreeDPrint.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
       "ThreeDPrint.Domain/1.0.0": {
         "runtime": {
           "ThreeDPrint.Domain.dll": {
@@ -605,6 +639,7 @@
         "dependencies": {
           "Microsoft.EntityFrameworkCore": "11.0.1",
           "Npgsql.EntityFrameworkCore.PostgreSQL": "11.0.0",
+          "ThreeDPrint.Application": "1.0.0",
           "ThreeDPrint.Domain": "1.0.0"
         },
         "runtime": {
@@ -621,6 +656,20 @@
       "type": "project",
       "serviceable": false,
       "sha512": ""
+    },
+    "FluentValidation/12.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-DR3lFbdnKucaaj1/8zMNOACMz/64igzox1yVZSFVsLxYB5mxAB+wFP1WZ8fjwrZnbU1KA1DoMzHKYKxUfuZ4wQ==",
+      "path": "fluentvalidation/12.2.0",
+      "hashPath": "fluentvalidation.12.2.0.nupkg.sha512"
+    },
+    "FluentValidation.DependencyInjectionExtensions/12.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-QpKXgiO9E6wXCh19X2Musn8MZM0xt7KQt/QrD6GDBn3MCUfy8a+rkhCzrYJNCfoxTsTRQ7bpKP8T3geTnJNNeQ==",
+      "path": "fluentvalidation.dependencyinjectionextensions/12.2.0",
+      "hashPath": "fluentvalidation.dependencyinjectionextensions.12.2.0.nupkg.sha512"
     },
     "Humanizer.Core/3.0.10": {
       "type": "package",
@@ -803,6 +852,11 @@
       "sha512": "sha512-koSfjkdQZfgQr3SyiSIBboDn+GiR0vZ3x9Uek9FJbXK0w5AiATV8KrnMEP8B8OAlO+Y3zQf0CPCNzwH+VIYDKg==",
       "path": "system.composition.typedparts/10.0.1",
       "hashPath": "system.composition.typedparts.10.0.1.nupkg.sha512"
+    },
+    "ThreeDPrint.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
     },
     "ThreeDPrint.Domain/1.0.0": {
       "type": "project",

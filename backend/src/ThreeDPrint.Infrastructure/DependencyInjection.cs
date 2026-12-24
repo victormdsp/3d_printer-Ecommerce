@@ -6,7 +6,6 @@ using ThreeDPrint.Infrastructure.Persistence;
 using ThreeDPrint.Infrastructure.Repositories;
 
 using ThreeDPrint.Application.Interfaces;
-using ThreeDPrint.Application.Managers;
 
 namespace ThreeDPrint.Infrastructure;
 
@@ -23,8 +22,8 @@ public static class DependencyInjection
             options.UseNpgsql(connectionString));
         
         // services.AddScoped<IRepository<Product>, ProductRepository>();
-        // services.AddScoped<IRepository<User>, UserRepository>();
-        services.AddScoped<IRepository<UserTypeManager>, UserTypeRepository>();
+        services.AddScoped<IUsersRepository, UsersRepository>();
+        services.AddScoped<IUserTypeRepository, UserTypeRepository>();
         return services;
     }
 }

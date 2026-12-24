@@ -6,31 +6,36 @@ public abstract class ARepository<T> : IRepository<T> where T : class
 
     public ThreeDPrintDbContext context;
 
-    public async Task<T?> GetById(int id)
+    public ARepository(ThreeDPrintDbContext _context)
+    {
+        context = _context;
+    }
+
+    public async Task<T?> GetByIdAsync(int id)
     {
         return await context.Set<T>().FindAsync(id);
     }
-    public async Task<IEnumerable<T>> GetAll()
+    public async Task<IEnumerable<T>> GetAllAsync()
     {
         return await Task.FromResult(context.Set<T>().ToList());
     }
-    public async Task Add(T entity)
+    public async Task AddAsync(T entity)
     {
-        context.Set<T>().Add(entity);
-        await Task.CompletedTask;
+        await context.Set<T>().AddAsync(entity);
+        await context.SaveChangesAsync();
     }
-    public async Task Update(T entity)
+    public async Task UpdateAsync(T entity)
     {
         context.Set<T>().Update(entity);
-        await Task.CompletedTask;
+        await context.SaveChangesAsync();
     }
-    public async Task Delete(int id)
+    public async Task DeleteAsync(int id)
     {
-        var entity = context.Set<T>().Find(id);
+        var entity = await context.Set<T>().FindAsync(id);
         if (entity != null)
         {
             context.Set<T>().Remove(entity);
         }
-        await Task.CompletedTask;
+        await context.SaveChangesAsync();
     }
 }
