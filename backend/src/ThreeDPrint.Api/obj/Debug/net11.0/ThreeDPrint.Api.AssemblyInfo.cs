@@ -10,10 +10,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("aa65776e-4937-4549-b3f3-f860ab9d3573")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("ThreeDPrint.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bdc799a90463980e2fb2c238dda61b1a8c621880")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a02be9ac1b030278189fcc38ec01753c3437b3ae")]
 [assembly: System.Reflection.AssemblyProductAttribute("ThreeDPrint.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ThreeDPrint.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

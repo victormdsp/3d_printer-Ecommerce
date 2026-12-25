@@ -1,0 +1,16 @@
+/Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Application/bin/Debug/net11.0/ThreeDPrint.Application.deps.json
+/Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Application/bin/Debug/net11.0/ThreeDPrint.Application.dll
+/Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Application/bin/Debug/net11.0/ThreeDPrint.Application.pdb
+/Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Application/obj/Debug/net11.0/ThreeDPrint.Application.csproj.AssemblyReference.cache
+/Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Application/obj/Debug/net11.0/ThreeDPrint.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Application/obj/Debug/net11.0/ThreeDPrint.Application.AssemblyInfoInputs.cache
+/Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Application/obj/Debug/net11.0/ThreeDPrint.Application.AssemblyInfo.cs
+/Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Application/obj/Debug/net11.0/ThreeDPrint.Application.csproj.CoreCompileInputs.cache
+/Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Application/obj/Debug/net11.0/ThreeDPrint.Application.sourcelink.json
+/Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Application/obj/Debug/net11.0/ThreeDPrint.Application.dll
+/Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Application/obj/Debug/net11.0/refint/ThreeDPrint.Application.dll
+/Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Application/obj/Debug/net11.0/ThreeDPrint.Application.pdb
+/Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Application/obj/Debug/net11.0/ref/ThreeDPrint.Application.dll
+/Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Application/obj/Debug/net11.0/ThreeDPr.A0854AD2.Up2Date
+/Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Application/bin/Debug/net11.0/ThreeDPrint.Domain.dll
+/Users/victormdsp/Documents/3d_printer-Ecommerce/backend/src/ThreeDPrint.Application/bin/Debug/net11.0/ThreeDPrint.Domain.pdb
