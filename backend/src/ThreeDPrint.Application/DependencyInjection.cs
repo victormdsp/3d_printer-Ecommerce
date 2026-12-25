@@ -11,6 +11,7 @@ public static class DependencyInjection
         // Managers
         services.AddScoped<UserTypeManager>();
         services.AddScoped<UsersManager>();
+        services.AddScoped<ProductManager>();
 
         return services;
     }

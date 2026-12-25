@@ -21,9 +21,9 @@ public static class DependencyInjection
         services.AddDbContext<ThreeDPrintDbContext>(options =>
             options.UseNpgsql(connectionString));
         
-        // services.AddScoped<IRepository<Product>, ProductRepository>();
         services.AddScoped<IUsersRepository, UsersRepository>();
         services.AddScoped<IUserTypeRepository, UserTypeRepository>();
+        services.AddScoped<IProductRepository, ProductRepository>();
         return services;
     }
 }

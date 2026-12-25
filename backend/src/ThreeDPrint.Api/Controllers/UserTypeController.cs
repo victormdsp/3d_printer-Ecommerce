@@ -18,21 +18,10 @@ public class UserTypeController : ControllerBase
 
     // Get Methods
 
-    [HttpGet]
-    public async Task<IActionResult> GetAllUserTypes()
-    {
-        var userTypes = await userTypeManager.GetAllAsync();
-        if (userTypes == null || !userTypes.Any())
-        {
-            return Ok("Empty");
-        }
-        return Ok(userTypes);
-    }
-
     [HttpGet("{id}")]
     public async Task<IActionResult> GetUserTypeById(int id)
     {
-        var userType = await userTypeManager.GetByIdAsync(id);
+        UserType? userType = await userTypeManager.GetByIdAsync(id);
         if (userType == null)
         {
             return NotFound();
@@ -40,10 +29,21 @@ public class UserTypeController : ControllerBase
         return Ok(userType);
     }
 
+    [HttpGet]
+    public async Task<IActionResult> GetAllUserTypes()
+    {
+        IEnumerable<UserType> userTypes = await userTypeManager.GetAllAsync();
+        if (userTypes == null || !userTypes.Any())
+        {
+            return NotFound();
+        }
+        return Ok(userTypes);
+    }
+
     [HttpGet("access-level/{accessLevel}")]
     public async Task<IActionResult> GetUserTypeByAccessLevel(int accessLevel)
     {
-        var userType = await userTypeManager.GetByAccessLevelAsync(accessLevel);
+        UserType? userType = await userTypeManager.GetByAccessLevelAsync(accessLevel);
         if (userType == null)
         {
             return NotFound();

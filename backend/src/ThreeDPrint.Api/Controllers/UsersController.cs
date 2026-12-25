@@ -18,10 +18,10 @@ public class UsersController : ControllerBase
 
     // Get Methods
 
-    [HttpGet("/{id}")]
+    [HttpGet("{id}")]
     public async Task<IActionResult> GetUserByIdAsync(int id)
     {
-        var user = await usersManager.GetUserByIdAsync(id);
+        User? user = await usersManager.GetUserByIdAsync(id);
         if (user == null)
         {
             return NotFound();
@@ -55,5 +55,16 @@ public class UsersController : ControllerBase
 
         await usersManager.CreateUserAsync(user);
         return Ok();
+    }
+
+    [HttpPost("email")]
+    public async Task<IActionResult> GetUserByEmailAsync([FromBody] string email)
+    {
+        var user = await usersManager.GetUserByEmailAsync(email);
+        if (user == null)
+        {
+            return NotFound();
+        }
+        return Ok(user);
     }
 }

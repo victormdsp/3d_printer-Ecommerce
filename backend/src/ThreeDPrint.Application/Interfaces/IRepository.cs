@@ -1,3 +1,4 @@
+
 namespace ThreeDPrint.Application.Interfaces;
 
 public interface IRepository<T> where T : class

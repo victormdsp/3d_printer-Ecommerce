@@ -24,15 +24,15 @@ public class UsersManager
         return await usersRepository.GetAllAsync();
     }
 
-    public async Task<User?> GetUserByEmailAsync(string email)
-    {
-        return await usersRepository.GetUserByEmailAsync(email);
-    }
-
     // Post Methods
 
     public async Task CreateUserAsync(User userEntity)
     {
         await usersRepository.AddAsync(userEntity);
+    }
+
+    public async Task<User?> GetUserByEmailAsync(string email)
+    {
+        return await usersRepository.GetUserByEmailAsync(email);
     }
 }

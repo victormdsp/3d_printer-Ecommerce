@@ -7,7 +7,7 @@ namespace ThreeDPrint.Infrastructure.Repositories;
 
 public class UsersRepository : ARepository<User>, IUsersRepository
 {
-    public UsersRepository(ThreeDPrintDbContext _context) : base(_context)
+    public UsersRepository(ThreeDPrintDbContext context) : base(context)
     {
     }
 
