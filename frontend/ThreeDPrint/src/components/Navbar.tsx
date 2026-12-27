@@ -4,7 +4,7 @@ import { useAuth } from '../pages/Login/User';
 const COMPANY_NAME = 'PrintShop';
 
 export function Navbar() {
-  const { user, signIn, logout } = useAuth();
+  const { user, staff, signIn, logout } = useAuth();
 
   return (
     <header className="nav">
@@ -26,14 +26,25 @@ export function Navbar() {
           </button>
           <div className="dropdown">
             <div className="dropdown-panel">
-              {user ? (
-                <>
-                  <Link to="/orders">Previous orders</Link>
-                  <Link to="/account">My account</Link>
-                  <Link to="/saved">Saved products</Link>
-                  <button onClick={logout}>Logout</button>
-                </>
-              ) : (
+              {user ? 
+                staff ?
+                ( <>
+                    <Link to="/account">My account</Link>
+                    <Link to="/productsConf">Products</Link>
+                    <Link to="/printers">Printers</Link>
+                    <Link to="/materials">Materials</Link>
+                    <Link to="/financial">Financial</Link>
+                    <button onClick={logout}>Logout</button>
+                  </>
+                ) : 
+                (
+                  <>
+                    <Link to="/account">My account</Link>
+                    <Link to="/orders">Previous orders</Link>
+                    <Link to="/saved">Saved products</Link>
+                    <button onClick={logout}>Logout</button>
+                  </>
+                ) : (
                 <>
                   {/* signIn is the mock. Point these at your auth pages. */}
                   <button onClick={signIn}>Sign in</button>

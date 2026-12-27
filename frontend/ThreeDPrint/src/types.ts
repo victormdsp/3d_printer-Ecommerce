@@ -10,6 +10,7 @@ export interface User {
   name: string;
   email: string;
   avatarUrl?: string;
+  staff?: boolean;
 }
 
 export interface Order {
