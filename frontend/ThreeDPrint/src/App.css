@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap');
+
+:root { --bg: #eef1f4; --surface: #fff; --ink: #18212f; --muted: #566174; --accent: #ff5a1f; --line: #d3d9e1; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'Bricolage Grotesque', sans-serif; line-height: 1.5; }
+a { color: inherit; text-decoration: none; }
+button, input { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+.nav { display: flex; justify-content: space-between; align-items: center; padding: 12px 24px; background: var(--surface); border-bottom: 1px solid var(--line); }
+.brand { font-weight: 800; font-size: 1.35rem; }
+.nav-links { display: flex; align-items: center; gap: 24px; }
+.user-menu { position: relative; }
+.avatar { width: 40px; height: 40px; border-radius: 50%; border: 0; padding: 0; overflow: hidden; display: grid; place-items: center; background: var(--ink); color: #fff; cursor: pointer; font-weight: 600; }
+.avatar img { width: 100%; height: 100%; object-fit: cover; }
+/* padding (not margin) keeps the hover alive between avatar and menu */
+.dropdown { position: absolute; right: 0; top: 100%; padding-top: 8px; display: none; z-index: 10; }
+.user-menu:hover .dropdown, .user-menu:focus-within .dropdown { display: block; }
+.dropdown-panel { width: 200px; padding: 6px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 12px 28px #18212f22; }
+.dropdown-panel > * { display: block; width: 100%; padding: 8px 12px; border: 0; border-radius: 6px; background: none; text-align: left; cursor: pointer; }
+.dropdown-panel > *:hover { background: var(--bg); }
+
+main { max-width: 1040px; margin: 0 auto; padding: 24px; }
+.hero { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 40px; padding: 48px 0; }
+.hero > div:first-child { flex: 1 1 340px; }
+h1 { font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.05; margin: 0 0 16px; font-weight: 800; }
+.hero p { color: var(--muted); max-width: 42ch; }
+.cta { display: inline-block; margin-top: 8px; padding: 12px 22px; border-radius: 8px; background: var(--accent); color: var(--ink); font-weight: 600; }
+
+/* the hero object: a part being printed layer by layer */
+.print { width: 260px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; }
+.nozzle { width: 34px; height: 34px; background: var(--ink); clip-path: polygon(0 0, 100% 0, 100% 55%, 50% 100%, 0 55%); }
+.layers { width: 150px; height: 170px; margin-top: 6px; border-radius: 40px 40px 6px 6px; background: repeating-linear-gradient(var(--accent) 0 7px, #c94312 7px 9px); animation: grow 3s steps(19) both; }
+.bed { width: 100%; height: 12px; background: var(--ink); border-radius: 4px; }
+@keyframes grow { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0); } }
+@media (prefers-reduced-motion: reduce) { .layers { animation: none; } }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+.card-art { height: 140px; border-radius: 6px; background: repeating-linear-gradient(currentColor 0 6px, transparent 6px 9px); }
+.card h3 { margin: 12px 0 4px; font-size: 1.05rem; }
+.card p { display: flex; justify-content: space-between; margin: 0; color: var(--muted); }
+.search { width: 100%; max-width: 420px; padding: 10px 14px; margin-bottom: 24px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+
+.btn { display: inline-block; padding: 10px 18px; border: 0; border-radius: 8px; background: var(--accent); color: var(--ink); font-weight: 600; cursor: pointer; }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.btn-secondary { background: var(--bg); border: 1px solid var(--line); }
+.page-actions { display: flex; justify-content: space-between; align-items: center; }
+.modal-overlay { position: fixed; inset: 0; display: grid; place-items: center; background: #18212f55; z-index: 20; }
+.modal { width: min(440px, calc(100vw - 48px)); background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px; box-shadow: 0 12px 28px #18212f22; }
+.modal-head { display: flex; justify-content: space-between; align-items: center; }
+.modal-head h2 { margin: 0; font-size: 1.25rem; }
+.modal-close { border: 0; background: none; font-size: 1.4rem; cursor: pointer; }
+.modal label, .modal .file-field { display: block; margin: 14px 0 4px; color: var(--muted); }
+.modal input[type="text"], .modal input[type="number"] { width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.material-list { max-height: 220px; overflow-y: auto; border: 1px solid var(--line); border-radius: 8px; padding: 6px; margin-top: 6px; background: var(--surface); }
+.material-item { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 8px; border-radius: 6px; }
+.material-item:hover { background: var(--bg); }
+.material-item .qty { width: 90px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; }
+.breakdown { margin: 10px 0 0; color: var(--muted); }
+
+.card-click { text-align: left; cursor: pointer; width: 100%; background: var(--surface); }
+.card-click:hover { border-color: var(--accent); }
+.card-inactive { opacity: 0.55; }
+.badge-inactive { display: inline-block; margin-left: 8px; padding: 2px 8px; border-radius: 999px; background: var(--bg); border: 1px solid var(--line); font-size: 0.75rem; color: var(--muted); vertical-align: middle; }
+.btn-danger { background: #c94312; color: #fff; }
+.modal-wide { width: min(640px, calc(100vw - 48px)); }
+
+.badge-active { display: inline-block; margin-left: 8px; padding: 2px 8px; border-radius: 999px; background: #1f9d8a22; border: 1px solid #1f9d8a; font-size: 0.75rem; color: #14705c; vertical-align: middle; }
+
+.card { transition: border-color .15s ease; }
+a.card:hover { border-color: var(--accent); }

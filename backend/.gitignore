@@ -1,0 +1,14 @@
+/src/ThreeDPrint.Api/bin/
+/src/ThreeDPrint.Api/obj/
+
+/src/ThreeDPrint.Application/bin/
+/src/ThreeDPrint.Application/obj/
+
+/src/ThreeDPrint.Domain/bin/
+/src/ThreeDPrint.Domain/obj/
+
+/src/ThreeDPrint.Infrastructure/bin/
+/src/ThreeDPrint.Infrastructure/obj/
+
+/src/ThreeDPrint.Worker/bin/
+/src/ThreeDPrint.Worker/obj/
