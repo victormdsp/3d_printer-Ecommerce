@@ -1,7 +1,7 @@
-import type { Product } from '../../types';
+import type { IProduct } from '../../Interfaces/IProduct';
 import { LinkedCard } from '../../components/LinkedCard';
 
-export function ProductCard({ product }: { product: Product }) {
+export function ProductCard({ product }: { product: IProduct }) {
   return (
     <LinkedCard to={`/products/${product.id}`}>
       <div className="card-art" style={{ color: product.color }} />

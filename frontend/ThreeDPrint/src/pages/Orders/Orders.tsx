@@ -1,10 +1,11 @@
-import type { Order, Product } from '../../types';
+import type { IProduct } from '../../Interfaces/IProduct';
+import type { IOrder } from '../../Interfaces/IOrder';
 import { useEffect, useState } from 'react';
 import { orders } from '../../data/orders';
 import './Orders.css';
 
 export function Orders() {
-   const [orderList, setOrders] = useState<Order[]>([]);
+   const [orderList, setOrders] = useState<IOrder[]>([]);
 
     useEffect(() => {
         // Fetch orders from API or use mock data
@@ -30,7 +31,7 @@ export function Orders() {
                 <strong>${order.totalPrice}</strong>
               </header>
               <ul className="order-items">
-                {order.products.map((product: Product) => (
+                {order.products.map((product: IProduct) => (
                   <li key={product.id}>
                     <span className="swatch" style={{ background: product.color }} aria-hidden="true" />
                     <div>

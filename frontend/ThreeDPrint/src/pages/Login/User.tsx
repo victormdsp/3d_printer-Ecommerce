@@ -1,8 +1,8 @@
 import { createContext, useContext, useState, type ReactNode } from 'react';
-import type { User } from '../../types';
+import type { IUser } from '../../Interfaces/IUser';
 
 interface Auth {
-  user: User | null;
+  user: IUser | null;
   staff: boolean;
   signIn: () => void;
   logout: () => void;
@@ -12,7 +12,7 @@ const User = createContext<Auth | null>(null);
 
 // Fake auth so you can try both menu states. Replace with your real one.
 export function AuthProvider({ children }: { children: ReactNode }) {
-  const [user, setUser] = useState<User | null>(null);
+  const [user, setUser] = useState<IUser | null>(null);
   const [staff, setStaff] = useState<boolean>(false);
 
   const userInfo = () => {

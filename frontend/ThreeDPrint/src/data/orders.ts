@@ -1,6 +1,6 @@
-import type { Order } from '../types';
+import type { IOrder } from '../Interfaces/IOrder';
 
-export const orders: Order[] = [
+export const orders: IOrder[] = [
   {
     id: 1,
     products: [

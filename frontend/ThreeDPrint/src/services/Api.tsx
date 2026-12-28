@@ -1,9 +1,10 @@
 import { useQuery } from '@tanstack/react-query';
-import type { Order, Product } from '../types';
+import type { IProduct } from '../Interfaces/IProduct';
+import type { IOrder } from '../Interfaces/IOrder';
 
 interface Resources {
-  products: Product[];
-  orders: Order[];
+  products: IProduct[];
+  orders: IOrder[];
 }
 
 type Params = Record<string, string | number | undefined>;
@@ -21,4 +22,14 @@ export function useResource<K extends keyof Resources>(name: K, params: Params =
       return res.json();
     },
   });
+}
+
+export async function fetchRequest(url: string, method: string, payload: any) {
+  const res = await fetch(url, {
+    method: method,
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload),
+  })
+
+  return res;
 }

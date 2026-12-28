@@ -20,9 +20,9 @@ export function LoginPage({ mode }: { mode: LoginMode }) {
 
   const mutation = useMutation({
     mutationFn: (payload: LoginPayload) => loginRequest(mode, payload),
-    onSuccess: (data) => {
+    onSuccess: () => {
       if (mode === 'forgot') return;
-      signIn({ name: data?.userName || name.trim(), avatarUrl: data?.avatarUrl ?? '', email: data?.userEmail ?? email.trim() });
+      signIn();
       navigate('/');
     },
   });

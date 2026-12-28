@@ -1,7 +1,7 @@
-import type { Product } from '../types';
+import type { IProduct } from '../Interfaces/IProduct';
 
 // Mock data. Swap for your API call once the backend is ready.
-export const products: Product[] = [
+export const products: IProduct[] = [
   { id: 1, name: 'Articulated dragon', price: 24, material: 'PLA', color: '#1f9d8a' },
   { id: 2, name: 'Desk cable organizer', price: 9, material: 'PETG', color: '#3454d1' },
   { id: 3, name: 'Planter pot', price: 14, material: 'PLA', color: '#e8663d' },

@@ -31,7 +31,7 @@ function Customize({ product }: { product: Product }) {
 
   return (
     <div className="product">
-      <ModelViewer color={color} />
+      <ModelViewer model={{ color }} />
       <div>
         <h1>{product.name}</h1>
         <p className="price">${price.toFixed(2)}</p>

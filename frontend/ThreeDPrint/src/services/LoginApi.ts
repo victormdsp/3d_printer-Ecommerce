@@ -1,3 +1,5 @@
+import { fetchRequest } from "./Api";
+
 const API_URL = import.meta.env.VITE_API_URL;
 
 // Change these to match your .NET routes.
@@ -16,11 +18,7 @@ export interface LoginPayload {
 }
 
 export async function loginRequest(mode: LoginMode, payload: LoginPayload) {
-  const res = await fetch(`${API_URL}${ROUTES[mode]}`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(payload),
-  });
+    const res = await fetchRequest(`${API_URL}${ROUTES[mode]}`, 'POST', payload);
 
   if (!res.ok) {
     if (mode === 'signIn' && res.status === 401) throw new Error('Wrong email or password.');

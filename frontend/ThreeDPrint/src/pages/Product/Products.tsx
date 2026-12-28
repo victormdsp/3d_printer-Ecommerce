@@ -1,14 +1,12 @@
-import { useState, useEffect } from 'react';
+import { useEffect } from 'react';
 import { ProductCard } from './ProductCard';
 import { products } from '../../data/products';
 import { SearchFilter } from '../../components/SearchFilter';
 
 export function Products() {
-  const [query, setQuery] = useState('');
-  const term = query.trim().toLowerCase();
-  const results = products.filter((p) => p.name.toLowerCase().includes(term));
+  const results = products.filter((p) => p.name.toLowerCase());
 
-  const getProducts = async (name?: string) => {
+  const getProducts = async () => {
 
   };
 
@@ -19,7 +17,7 @@ export function Products() {
   return (
     <section>
       <h1>Products</h1>
-      <SearchFilter apiFunction={getProducts}/>
+      <SearchFilter apiFunction={getProducts} />
       {results.length ? (
         <div className="grid">
           {results.map((p) => <ProductCard key={p.id} product={p} />)}
